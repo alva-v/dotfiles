@@ -44,7 +44,6 @@ if [ -d "$xinitdir"/xinitrc.d ] ; then
 	unset f
 fi
 
-setxkbmap fr & # Set keymap
 ~/.fehbg & # Set wallpaper
 
 exec i3
