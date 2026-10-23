@@ -29,7 +29,7 @@ cpu_temperature 0 {
 
 disk "/" {
   format = "💾%free (%percentage_free)"
-  low_threshold = 5
+  low_threshold = 15
 }
 
 time {
