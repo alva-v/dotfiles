@@ -227,6 +227,7 @@ assign [class="Gnome-terminal"] $ws3
 assign [class="codium"] $ws3
 assign [class="Joplin"] $ws3
 assign [class="Anki"] $ws3
+assign [class="tellico"] $ws3
 assign [class="Element"] $ws2
 assign [class="signal"] $ws2
 assign [class="thunderbird-default"] $ws2
