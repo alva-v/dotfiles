@@ -1,0 +1,9 @@
+directory: ~/Music
+library: ~/data/musiclibrary.db
+import:
+  hardlink: yes
+plugins: musicbrainz
+paths: 
+  default: $albumartist/$year - $album%aunique{}/$track - $title
+  singleton: $artist/$year - $title%sunique{}
+  comp: Various/$year - $album%aunique{}/$track - $title
